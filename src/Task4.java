@@ -24,7 +24,7 @@ public class Task4 {
             System.out.println(Arrays.toString(array[i]));
         }
 
-        System.out.println("\nВывод:");
+        System.out.println("\nИтог:");
         for (int i = 0; i < 5; i++) {
             System.out.println("array[" + i + "][" + i + "] = " + array[i][i]);
         }
